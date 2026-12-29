@@ -34,6 +34,8 @@ Level 2 is the challenge field: it has five observation points, six moving barri
 
 The top HUD continuously shows the current level, score, observation progress, animal disturbance count (`ALERTS`), and the Level 2 timer. It is synchronized every frame and after state changes so scoring, arrivals, disturbances, transitions, warnings, and game over are reflected immediately.
 
+The interface has four clear states: a start screen with the title, objective, and controls; the active gameplay screen; a victory screen after both levels; and a game-over screen if the Level 2 timer expires. The Restart button restores the original Level 1 route and resets score, photos, timer, disturbances, and progress.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day

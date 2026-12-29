@@ -11,6 +11,7 @@
     {name:'Mirrorwater Bend',title:'MIRRORWATER BLIND',kind:'Kingfisher',animal:'bird',x:1190,y:265,blind:{x:1070,y:365},a:{x:1250,y:315},emoji:'✦',color:'#4e9a9b',done:false,spooked:false,calm:1,look:2.1,desc:'A kingfisher by the water'},
     {name:'Fern Hollow',title:'FERN HOLLOW BLIND',kind:'Red fox',animal:'fox',x:1080,y:870,blind:{x:965,y:760},a:{x:1090,y:570},emoji:'◆',color:'#bd7650',done:false,spooked:false,calm:1,look:3.6,desc:'A fox at the edge of the hollow'}
   ];
+  const levelOneSnapshot=points.map(p=>({...p,blind:{...p.blind},a:{...p.a}}));
   // Map art is deliberately deterministic so each field day has the same readable trail network.
   let randSeed=73192; function rand(){randSeed=(randSeed*1664525+1013904223)>>>0;return randSeed/4294967296;}
   const trees=[], grass=[], flowers=[], reeds=[], bushes=[], rocks=[], wanderers=[], butterflies=[], movingObstacles=[];
@@ -90,7 +91,7 @@
     if(target&&pDist<48&&!target.spooked&&noise<.3&&moving===false&&focus>=1&&target._approached!==true){target._approached=true;approachCount++;quietApproaches++;toast('A quiet approach. Hold your position and watch for the moment.');}
     if(target&&pDist<48&&!target.spooked&&noise<.3&&target._reached!==true){target._reached=true;reward+=100;ui.reward.textContent=`${reward} TOKENS`;toast('Observation point reached safely - +100 field tokens');}
     ui.progress.textContent=`${points.filter(p=>p.done).length} / 3`;ui.score.textContent=photoScore+reward;ui.level.textContent=`LEVEL ${level}`;
-    if(points.every(p=>p.done)){if(level>=2){running=false;paused=false;ui.end.classList.remove('hidden');$('endTitle').textContent=`LEVEL ${level} COMPLETE`;$('endCopy').textContent=`All five observation points completed with ${Math.ceil(timeLeft)} seconds remaining. Final score: ${photoScore+reward} points.`;}else finish();}
+    if(points.every(p=>p.done)){if(level>=2){running=false;paused=false;ui.end.classList.remove('hidden');$('endTitle').textContent='VICTORY · BOTH LEVELS COMPLETE';$('endCopy').textContent=`You completed all observation points across both levels with ${Math.ceil(timeLeft)} seconds remaining. Final score: ${photoScore+reward} points.`;}else finish();}
   }
   function locationFor(x,y){if(y<370&&x<500)return'WILLOW MEADOW';if(y<390&&x>900)return'MIRRORWATER BEND';if(y>730&&x>800)return'FERN HOLLOW';if(x>690&&x<900)return'OLD FOOTBRIDGE';return'PINE NEEDLE TRAIL';}
   function clockText(t){const mins=Math.floor((t%24)*60),hr=Math.floor((t%24));return`${String((hr%12)||12).padStart(2,'0')}:${String(mins%60).padStart(2,'0')} ${hr<12?'AM':'PM'}`;}
@@ -115,4 +116,6 @@
   function syncHUD(){const done=points.filter(p=>p.done).length;ui.level.textContent=`LEVEL ${level}`;ui.progress.textContent=`${done} / ${points.length}`;ui.score.textContent=photoScore+reward;ui.disturbance.textContent=disturbances;ui.timer.textContent=level>=2?`${Math.ceil(timeLeft)}s`:'—';ui.timer.classList.toggle('warning',level>=2&&timeLeft<=15&&timeLeft>0);}
   const renderAssignmentList=updateList;updateList=function(){renderAssignmentList();syncHUD();};
   const resetField=start;start=function(){timeLeft=level>=2?60:0;warningShown=false;ui.timer.classList.remove('warning');ui.timer.textContent=level>=2?'60s':'—';resetField();};
+  function restartFromLevelOne(){points.splice(0,points.length,...levelOneSnapshot.map(p=>({...p,blind:{...p.blind},a:{...p.a}})));level=1;timeLeft=0;warningShown=false;reward=0;photoScore=0;disturbances=0;totalPhotos=0;quietApproaches=0;approachCount=0;ui.timer.textContent='—';ui.timer.classList.remove('warning');ui.end.classList.add('hidden');ui.start.classList.add('hidden');begin();toast('Fresh field day · Level 1 begins again.');}
+  $('restartButton').addEventListener('click',restartFromLevelOne);
 })();
