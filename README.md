@@ -24,6 +24,8 @@ Each observation point is a bright numbered beacon with a circular blind zone. Y
 
 Animals have a safety radius. Entering it causes the subject to react, flee away from the photographer, and increment the disturbance counter. The HUD reports `WILDLIFE CALM`, `WILDLIFE ALERT`, or `WILDLIFE FLEEING`; step back and wait for the animal to settle before continuing.
 
+At a blind, hold still until focus locks and press **Space** to photograph the nearby assignment animal. A successful frame produces a Canvas flash and a `+250 PHOTO POINTS` burst. Space used outside the close-range focus window receives guidance but no points. Each observation subject is marked complete after its first successful frame, so repeated presses cannot score it twice.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
