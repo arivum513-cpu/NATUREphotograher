@@ -47,7 +47,7 @@ Level 1 is a relaxed onboarding route with three clearly numbered observation po
 
 ### Level 2 - Moving trail challenge
 
-Level 2 introduces a different route with five observation points, six smoothly moving barriers, collision detection against those barriers, and a 60-second countdown. The timer warns at 15 seconds. Complete all five points before time expires to win. Reaching zero seconds first shows Game Over.
+Level 2 introduces a different, denser route with five observation points, six smoothly moving barriers, crossing log hazards, and shadowy understory that makes navigation less predictable. Collision detection applies to every barrier and log, and a 60-second countdown warns at 15 seconds. Complete all five points before time expires to win. Reaching zero seconds first shows Game Over.
 
 Completing both levels displays the Victory screen. Restart restores the original Level 1 route and resets level, score, photographs, timer, disturbances, and progress.
 
