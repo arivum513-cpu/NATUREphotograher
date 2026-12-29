@@ -28,6 +28,8 @@ At a blind, hold still until focus locks and press **Space** to photograph the n
 
 This is a low-hazard, open exploration game: there is no countdown timer, health bar, combat, or forced failure. The only consequence of rushing is that wildlife becomes alert and flees. Explore at your own pace, reach all three observation points, and keep a respectful distance.
 
+The top HUD shows the current level, observation progress, and combined score. Completing all three points displays a `LEVEL 1 COMPLETE` message, then automatically transitions into Level 2 with three new habitats and observation routes.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
