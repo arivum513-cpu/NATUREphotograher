@@ -1,0 +1,35 @@
+# Nature Photographer — Wildwood Field Notes
+
+A complete, single-player HTML5 Canvas stealth and nature-photography game. Explore Wildwood's connected trails, reach three field blinds, and take photographs without disturbing wildlife.
+
+## Play
+
+Open `index.html` in a modern desktop or mobile browser. No install, build step, library, or server is required. The game uses a single Canvas for the world and draws its scenery and wildlife in code. It has a medium difficulty curve: safe routes are visible, while noise, alertness, and focus reward deliberate play.
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| W A S D / Arrow keys | Walk the reserve |
+| Hold Shift | Crouch-walk quietly (slower, much less noise) |
+| Space | Take a photograph when a subject is in range and focus is ready |
+| M | Open or close the trail map |
+| P / Escape | Pause or resume |
+
+On touch screens, use the on-screen directional pad and shutter button.
+
+## Field day
+
+Follow the pale trails to three observation blinds. Each provides a different wildlife assignment: a deer, kingfisher, or fox. The nearest destination and distance appear at the top of the scene and in the assignment list. Stay on the trail and use a slow crouch approach as you near wildlife. Noise rises with speed and proximity; a startled animal flees, and it takes time to feel safe again. Stop at the blind's marked position, let your presence settle, then frame and photograph the animal. You have 12 frames, so choose your moments. Completing all three field assignments ends the day with a summary of your photos, quiet approaches, and time.
+
+## Files
+
+- `index.html` — game layout, HUD, overlays, and accessible controls
+- `style.css` — responsive field-journal interface
+- `script.jss` — Canvas renderer, game simulation, wildlife behavior, input, and progression
+
+Everything is implemented with HTML, CSS, browser JavaScript, and the HTML5 Canvas API; there are no game libraries or frameworks.
+
+## Difficulty
+
+Wildwood is tuned for a medium challenge: short routes are easy to read, while noise, subject alertness, focus timing, and a limited 12-frame roll make each approach matter.
