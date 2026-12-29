@@ -30,6 +30,8 @@ This is a low-hazard, open exploration game: there is no countdown timer, health
 
 The top HUD shows the current level, observation progress, and combined score. Completing all three points displays a `LEVEL 1 COMPLETE` message, then automatically transitions into Level 2 with three new habitats and observation routes.
 
+Level 2 is the challenge field: it has five observation points, six moving barriers that sweep across the trails, collision detection against those moving obstacles, and a 60-second countdown. The HUD turns the timer red and warns at 15 seconds. If the timer reaches zero before all five points are complete, the field day ends with a `GAME OVER` message.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day

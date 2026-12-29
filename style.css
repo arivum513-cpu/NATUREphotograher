@@ -4,4 +4,5 @@
 .field-reward{font:8px var(--mono);letter-spacing:.7px;color:#17241c;background:#d4dc91;padding:4px 6px;border-radius:2px;margin-left:8px}
 .stealth-copy small#animalStatus{font:8px var(--mono);letter-spacing:.35px;color:#c0cbb9}
 .progress-score{display:flex;gap:16px;color:#91a08d;font:8px var(--mono);letter-spacing:.8px}.progress-score b{color:#d4dc91;font-weight:500;margin-left:4px}
+.countdown{color:#91a08d}.countdown b{color:#d4dc91}.countdown b.warning{color:#f08a6d;animation:timerPulse .7s ease-in-out infinite alternate}@keyframes timerPulse{to{transform:scale(1.16);text-shadow:0 0 10px #ee806c}}
 .photo-reward{position:absolute;z-index:6;left:50%;top:42%;transform:translate(-50%,16px) scale(.85);opacity:0;pointer-events:none;color:#fff4ba;background:#253a2ada;border:1px solid #e4d995;padding:10px 15px;border-radius:3px;font:11px var(--mono);letter-spacing:1px;box-shadow:0 5px 24px #101b1788;transition:opacity .18s,transform .35s}.photo-reward.show{opacity:1;transform:translate(-50%,0) scale(1)}
