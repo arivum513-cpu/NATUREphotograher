@@ -26,6 +26,8 @@ Animals have a safety radius. Entering it causes the subject to react, flee away
 
 At a blind, hold still until focus locks and press **Space** to photograph the nearby assignment animal. A successful frame produces a Canvas flash and a `+250 PHOTO POINTS` burst. Space used outside the close-range focus window receives guidance but no points. Each observation subject is marked complete after its first successful frame, so repeated presses cannot score it twice.
 
+This is a low-hazard, open exploration game: there is no countdown timer, health bar, combat, or forced failure. The only consequence of rushing is that wildlife becomes alert and flees. Explore at your own pace, reach all three observation points, and keep a respectful distance.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
