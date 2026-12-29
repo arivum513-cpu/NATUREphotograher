@@ -22,6 +22,8 @@ The reserve is rendered as one continuous Canvas scene with layered grass, flowe
 
 Each observation point is a bright numbered beacon with a circular blind zone. You must physically walk into the zone while keeping field presence quiet; a safe arrival is marked in-world and awards 100 field tokens. Only then can you settle, focus, and photograph the assignment subject.
 
+Animals have a safety radius. Entering it causes the subject to react, flee away from the photographer, and increment the disturbance counter. The HUD reports `WILDLIFE CALM`, `WILDLIFE ALERT`, or `WILDLIFE FLEEING`; step back and wait for the animal to settle before continuing.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
