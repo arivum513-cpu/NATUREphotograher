@@ -7,9 +7,9 @@
   let dpr=1, cw=900, ch=600, scale=1, camX=0, camY=0, running=false, paused=false, mapOpen=false, startedAt=0, elapsed=0, last=0, toastTimer=0, totalPhotos=0, quietApproaches=0, approachCount=0, reward=0, photoScore=0, disturbances=0, level=1, timeLeft=0, warningShown=false, noise=0, flash=0, ambience=false, keys={}, touch={x:0,y:0,crouch:false}, time=6.5;
   const player={x:170,y:890,angle:-.7,walk:0,moving:false,crouch:false,still:2,radius:16,vx:0,vy:0};
   const points=[
-    {name:'Willow Meadow',title:'MEADOW BLIND',kind:'Red deer',animal:'deer',x:315,y:245,blind:{x:400,y:365},a:{x:555,y:265},emoji:'♘',color:'#cfaa83',done:false,spooked:false,calm:1,look:0,desc:'A red deer at the meadow edge'},
-    {name:'Mirrorwater Bend',title:'MIRRORWATER BLIND',kind:'Kingfisher',animal:'bird',x:1190,y:265,blind:{x:1070,y:365},a:{x:1250,y:315},emoji:'✦',color:'#4e9a9b',done:false,spooked:false,calm:1,look:2.1,desc:'A kingfisher by the water'},
-    {name:'Fern Hollow',title:'FERN HOLLOW BLIND',kind:'Red fox',animal:'fox',x:1080,y:870,blind:{x:965,y:760},a:{x:1090,y:570},emoji:'◆',color:'#bd7650',done:false,spooked:false,calm:1,look:3.6,desc:'A fox at the edge of the hollow'}
+    {name:'1 · Willow Meadow',title:'MEADOW BLIND',kind:'Red deer',animal:'deer',x:315,y:245,blind:{x:400,y:365},a:{x:555,y:265},emoji:'♘',color:'#cfaa83',done:false,spooked:false,calm:1,look:0,desc:'Start here: follow the pale trail to the first beacon'},
+    {name:'2 · Mirrorwater Bend',title:'MIRRORWATER BLIND',kind:'Kingfisher',animal:'bird',x:1190,y:265,blind:{x:1070,y:365},a:{x:1250,y:315},emoji:'✦',color:'#4e9a9b',done:false,spooked:false,calm:1,look:2.1,desc:'Follow the water trail to the second beacon'},
+    {name:'3 · Fern Hollow',title:'FERN HOLLOW BLIND',kind:'Red fox',animal:'fox',x:1080,y:870,blind:{x:965,y:760},a:{x:1090,y:570},emoji:'◆',color:'#bd7650',done:false,spooked:false,calm:1,look:3.6,desc:'Take the fern path to the final beacon'}
   ];
   const levelOneSnapshot=points.map(p=>({...p,blind:{...p.blind},a:{...p.a}}));
   // Map art is deliberately deterministic so each field day has the same readable trail network.

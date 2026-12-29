@@ -41,9 +41,9 @@ Keyboard movement prevents browser scrolling during gameplay. The game starts on
 
 ## Levels
 
-### Level 1 - Quiet field day
+### Level 1 - Beginner field training
 
-Level 1 is a relaxed onboarding route with three observation points. There is no countdown. Learn movement, crouching, wildlife distance, focus, and photography.
+Level 1 is a relaxed onboarding route with three clearly numbered observation points: Willow Meadow, Mirrorwater Bend, and Fern Hollow. There is no countdown. Follow the pale trail, use the training tips, learn crouching and wildlife distance, wait for focus, and practice photography before Level 2.
 
 ### Level 2 - Moving trail challenge
 
