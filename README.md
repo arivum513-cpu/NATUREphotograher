@@ -36,6 +36,8 @@ The top HUD continuously shows the current level, score, observation progress, a
 
 The interface has four clear states: a start screen with the title, objective, and controls; the active gameplay screen; a victory screen after both levels; and a game-over screen if the Level 2 timer expires. The Restart button restores the original Level 1 route and resets score, photos, timer, disturbances, and progress.
 
+The Canvas loop uses `requestAnimationFrame`, starts only from the Start button flow, cancels after victory/game over, and restarts from a clean Level 1 state. Arrow/WASD/Space key handling prevents browser scrolling during gameplay and ignores keyboard attempts to bypass the Start screen.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
