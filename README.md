@@ -20,6 +20,8 @@ Movement is continuous and responsive in all four directions. The photographer i
 
 The reserve is rendered as one continuous Canvas scene with layered grass, flowers, bushes, rocks, trees, reeds, water, a footbridge, and mossy ground variation. Wildlife is deliberately ambient: several deer, foxes, rabbits, and butterflies wander or flutter through the reserve with simple idle animation. Photography remains tied to the marked blinds, so animals are not click targets.
 
+Each observation point is a bright numbered beacon with a circular blind zone. You must physically walk into the zone while keeping field presence quiet; a safe arrival is marked in-world and awards 100 field tokens. Only then can you settle, focus, and photograph the assignment subject.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
