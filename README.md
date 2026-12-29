@@ -1,57 +1,85 @@
-# Nature Photographer — Wildwood Field Notes
+# Nature Photographer - Wildwood Field Notes
 
-A complete, single-player HTML5 Canvas stealth and nature-photography game. Explore Wildwood's connected trails, reach three field blinds, and take photographs without disturbing wildlife.
+## Project description
 
-## Play
+Nature Photographer is a single-player 2D HTML5 Canvas stealth and photography game. Explore a living forest, reach marked observation blinds, respect wildlife safety distances, and capture field photographs without disturbing the animals.
 
-Open `index.html` in a modern desktop or mobile browser. No install, build step, library, or server is required. The game uses a single Canvas for the world and draws its scenery and wildlife in code. It has a medium difficulty curve: safe routes are visible, while noise, alertness, and focus reward deliberate play.
+## Objective
+
+Complete every observation point in both levels. Move carefully, keep wildlife calm, reach each blind physically, hold still until the camera focuses, and press Space for a close-range photograph. Disturbances make animals flee and do not award photo points.
 
 ## Controls
 
 | Input | Action |
 | --- | --- |
-| W A S D / Arrow keys | Walk the reserve |
-| Hold Shift | Crouch-walk quietly (slower, much less noise) |
-| Space | Take a photograph when a subject is in range and focus is ready |
+| W, A, S, D | Move up, left, down, and right |
+| Arrow keys | Move in all four directions |
+| Hold Shift | Crouch-walk more quietly and slowly |
+| Space | Photograph the nearby assignment animal after focus locks |
 | M | Open or close the trail map |
-| P / Escape | Pause or resume |
+| P or Escape | Pause or resume active gameplay |
+| Touch controls | Use the on-screen direction pad, crouch, and shutter buttons |
 
-Movement is continuous and responsive in all four directions. The photographer is bounded by the Canvas edges and solid tree trunks; collision resolution lets the character slide along an obstacle instead of passing through it.
+Keyboard movement prevents browser scrolling during gameplay. The game starts only when **BEGIN YOUR FIELD DAY** is clicked. Keyboard input cannot bypass the start screen.
 
-The reserve is rendered as one continuous Canvas scene with layered grass, flowers, bushes, rocks, trees, reeds, water, a footbridge, and mossy ground variation. Wildlife is deliberately ambient: several deer, foxes, rabbits, and butterflies wander or flutter through the reserve with simple idle animation. Photography remains tied to the marked blinds, so animals are not click targets.
+## Features
 
-Each observation point is a bright numbered beacon with a circular blind zone. You must physically walk into the zone while keeping field presence quiet; a safe arrival is marked in-world and awards 100 field tokens. Only then can you settle, focus, and photograph the assignment subject.
+- Responsive Canvas game layout for laptop and desktop screens
+- Visible photographer character carrying a camera
+- Smooth WASD and arrow-key movement with Canvas-edge limits
+- Collision detection for trees, bushes, rocks, and moving barriers
+- Forest environment with grass, trees, bushes, rocks, flowers, reeds, water, and a footbridge
+- Ambient deer, foxes, rabbits, birds, and butterflies with natural animation
+- Wildlife safety radius, flee reactions, recovery behavior, and disturbance counter
+- Clearly marked observation-point beacons and blind zones
+- Safe-arrival rewards and observation progress HUD
+- Space-bar camera controls with focus lock, flash effect, and +250 photo points
+- Long-distance photographs receive no points
+- Per-subject scoring protection prevents duplicate rewards
+- Pause, map, restart, victory, and game-over screens
+- requestAnimationFrame loop starts from the Start button and stops at game end
 
-Animals have a safety radius. Entering it causes the subject to react, flee away from the photographer, and increment the disturbance counter. The HUD reports `WILDLIFE CALM`, `WILDLIFE ALERT`, or `WILDLIFE FLEEING`; step back and wait for the animal to settle before continuing.
+## Levels
 
-At a blind, hold still until focus locks and press **Space** to photograph the nearby assignment animal. A successful frame produces a Canvas flash and a `+250 PHOTO POINTS` burst. Space used outside the close-range focus window receives guidance but no points. Each observation subject is marked complete after its first successful frame, so repeated presses cannot score it twice.
+### Level 1 - Quiet field day
 
-This is a low-hazard, open exploration game: there is no countdown timer, health bar, combat, or forced failure. The only consequence of rushing is that wildlife becomes alert and flees. Explore at your own pace, reach all three observation points, and keep a respectful distance.
+Level 1 is a relaxed onboarding route with three observation points. There is no countdown. Learn movement, crouching, wildlife distance, focus, and photography.
 
-The top HUD shows the current level, observation progress, and combined score. Completing all three points displays a `LEVEL 1 COMPLETE` message, then automatically transitions into Level 2 with three new habitats and observation routes.
+### Level 2 - Moving trail challenge
 
-Level 2 is the challenge field: it has five observation points, six moving barriers that sweep across the trails, collision detection against those moving obstacles, and a 60-second countdown. The HUD turns the timer red and warns at 15 seconds. If the timer reaches zero before all five points are complete, the field day ends with a `GAME OVER` message.
+Level 2 introduces a different route with five observation points, six smoothly moving barriers, collision detection against those barriers, and a 60-second countdown. The timer warns at 15 seconds. Complete all five points before time expires to win. Reaching zero seconds first shows Game Over.
 
-The top HUD continuously shows the current level, score, observation progress, animal disturbance count (`ALERTS`), and the Level 2 timer. It is synchronized every frame and after state changes so scoring, arrivals, disturbances, transitions, warnings, and game over are reflected immediately.
+Completing both levels displays the Victory screen. Restart restores the original Level 1 route and resets level, score, photographs, timer, disturbances, and progress.
 
-The interface has four clear states: a start screen with the title, objective, and controls; the active gameplay screen; a victory screen after both levels; and a game-over screen if the Level 2 timer expires. The Restart button restores the original Level 1 route and resets score, photos, timer, disturbances, and progress.
+## HUD status
 
-The Canvas loop uses `requestAnimationFrame`, starts only from the Start button flow, cancels after victory/game over, and restarts from a clean Level 1 state. Arrow/WASD/Space key handling prevents browser scrolling during gameplay and ignores keyboard attempts to bypass the Start screen.
+The HUD continuously displays the current level, observation progress, player score, Level 2 timer, and animal disturbance count. Wildlife status changes between calm, alert, and fleeing. Score, timer, progress, and alerts update as soon as the game state changes.
 
-On touch screens, use the on-screen directional pad and shutter button.
+## Technologies
 
-## Field day
+- HTML5
+- CSS3 responsive layout and visual styling
+- Vanilla JavaScript
+- HTML5 Canvas 2D API
+- requestAnimationFrame game loop
 
-Follow the pale trails to three observation blinds. Each provides a different wildlife assignment: a deer, kingfisher, or fox. The nearest destination and distance appear at the top of the scene and in the assignment list. Stay on the trail and use a slow crouch approach as you near wildlife. Noise rises with speed and proximity; a startled animal flees, and it takes time to feel safe again. Stop at the blind's marked position, let your presence settle, then frame and photograph the animal. You have 12 frames, so choose your moments. Completing all three field assignments ends the day with a summary of your photos, quiet approaches, and time.
+No external libraries, frameworks, build tools, or game engines are required.
 
-## Files
+## How to play
 
-- `index.html` — game layout, HUD, overlays, and accessible controls
-- `style.css` — responsive field-journal interface
-- `script.jss` — Canvas renderer, game simulation, wildlife behavior, input, and progression
+1. Open `index.html` in a modern browser.
+2. Click **BEGIN YOUR FIELD DAY**.
+3. Use WASD or arrow keys to walk through the forest.
+4. Hold Shift near wildlife to reduce noise and movement speed.
+5. Follow the numbered beacon to an observation blind.
+6. Keep outside the animal safety radius and wait for the wildlife status to return to calm.
+7. Stand still until focus locks, then press Space to take the photograph.
+8. Complete all Level 1 points to transition automatically to Level 2.
+9. In Level 2, avoid moving barriers and finish all five points before the 60-second timer expires.
+10. Use Restart after Victory or Game Over to begin a clean Level 1 session.
 
-Everything is implemented with HTML, CSS, browser JavaScript, and the HTML5 Canvas API; there are no game libraries or frameworks.
+## Project files
 
-## Difficulty
-
-Wildwood is tuned for a medium challenge: short routes are easy to read, while noise, subject alertness, focus timing, and a limited 12-frame roll make each approach matter.
+- `index.html` - game layout, HUD, overlays, controls, and accessible labels
+- `style.css` - forest theme, responsive layout, buttons, HUD, overlays, and touch controls
+- `script.jss` - Canvas renderer, game state, movement, collisions, animals, scoring, levels, timer, and input handling
