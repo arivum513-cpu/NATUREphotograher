@@ -16,6 +16,8 @@ Open `index.html` in a modern desktop or mobile browser. No install, build step,
 | M | Open or close the trail map |
 | P / Escape | Pause or resume |
 
+Movement is continuous and responsive in all four directions. The photographer is bounded by the Canvas edges and solid tree trunks; collision resolution lets the character slide along an obstacle instead of passing through it.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
