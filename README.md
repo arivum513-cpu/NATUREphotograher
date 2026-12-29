@@ -32,6 +32,8 @@ The top HUD shows the current level, observation progress, and combined score. C
 
 Level 2 is the challenge field: it has five observation points, six moving barriers that sweep across the trails, collision detection against those moving obstacles, and a 60-second countdown. The HUD turns the timer red and warns at 15 seconds. If the timer reaches zero before all five points are complete, the field day ends with a `GAME OVER` message.
 
+The top HUD continuously shows the current level, score, observation progress, animal disturbance count (`ALERTS`), and the Level 2 timer. It is synchronized every frame and after state changes so scoring, arrivals, disturbances, transitions, warnings, and game over are reflected immediately.
+
 On touch screens, use the on-screen directional pad and shutter button.
 
 ## Field day
